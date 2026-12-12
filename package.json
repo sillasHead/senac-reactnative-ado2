@@ -8,8 +8,8 @@
     "eject": "expo eject"
   },
   "dependencies": {
-    "axios": "^0.21.4",
-    "expo": "~42.0.1",
+    "axios": "^0.34.0",
+    "expo": "~48.0.0",
     "expo-constants": "~11.0.2",
     "expo-status-bar": "~1.0.4",
     "react": "16.13.1",
@@ -19,7 +19,7 @@
     "react-native-web": "~0.13.12"
   },
   "devDependencies": {
-    "@babel/core": "^7.9.0"
+    "@babel/core": "^7.29.6"
   },
   "private": true
 }
